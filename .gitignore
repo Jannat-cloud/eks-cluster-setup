@@ -1,0 +1,18 @@
+# AWS CLI credentials/config (do NOT share these)
+.aws/
+*.kubeconfig
+.kube/
+*.log
+
+# System/Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (env files, keys, etc.)
+.env
+*.pem
+*.key
+*.crt
+secrets.yaml
